@@ -80,6 +80,10 @@ satellite image depicting an airport.
 | Maximum confidence | 0.8794 |
 | Minimum confidence | 0.2611 |
 
+### Sample Detection Output
+
+![Satellite Image Detection](results/predictions/airport_annotated.jpg)
+
 The annotated prediction is available at:
 
 `results/predictions/airport_annotated.jpg`
