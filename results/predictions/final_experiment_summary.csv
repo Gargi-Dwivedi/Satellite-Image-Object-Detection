@@ -1,0 +1,6 @@
+Metric,Value
+Total detections,14
+Detected classes,plane
+Average confidence,0.8114
+Maximum confidence,0.8794
+Minimum confidence,0.2611

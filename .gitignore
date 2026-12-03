@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/*
+!data/README.md
+
+# Model checkpoints
+*.pt
+*.pth
+*.onnx
+
+# Training runs
+runs/
+wandb/
+
+# Temporary files
+*.log
+.DS_Store
+
+
+# Keep the trained model in GitHub
+!models/
+!models/best.pt
